@@ -1,0 +1,14 @@
+Welcome to the 04.-T-_GrowSlime wiki!
+
+This is a space where I will freely write down implementation details, ideas, concerns, feelings, etc.
+
+### Day1
+* Finished 2 out of 9 lists.
+* The length of the tutorial video clips is about an hour, but I spent 8 hours following up with it. Because I decided to use visual scripting to implement functions that Goldmetal, the instructor, created by using Bolt. It is known that both of them are similar, but some of the functions have different usage, name, and structures. So, it took time to find the proper functions(Nodes in visual scripting) and learn how to use them.
+* What I have done today is...
+  * Created a basic scene
+  * Parallax infinite scrolling background (it feels like a vital technique in 2D games...)
+  * Created a script to make slime moves. It walks and stops for the randomly generated time between 1 to 5 seconds.
+  * Created borders to prevent slimes from moving outside the screen.
+  * Created a script to change the slimes' movement direction when they reach the borders.
+* How much time I spent on this is not important for now. What I am doing now is STUDYING, and I believe that these times will return to me with great achievements someday as always.
