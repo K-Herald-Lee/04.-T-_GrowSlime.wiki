@@ -19,3 +19,6 @@ This is a space where I will freely write down implementation details, ideas, co
   * a level-up system; slime gets exp over time and extra exp when the user clicks on it. When exp is enough, slime levels up to 3.
   * Drag & Drop
   * a sales system
+
+## Day3
+* How to access a custom script in visual scripting: https://forum.unity.com/threads/how-to-access-variables-of-a-static-class-with-visual-scripting.1125896/
