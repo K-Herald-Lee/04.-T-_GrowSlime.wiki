@@ -22,3 +22,9 @@ This is a space where I will freely write down implementation details, ideas, co
 
 ## Day3
 * How to access a custom script in visual scripting: https://forum.unity.com/threads/how-to-access-variables-of-a-static-class-with-visual-scripting.1125896/
+* Finished 7 out of 9 lists.
+  * Event control to connect UI and other game objects
+    * it would need more time to efficiently use the super unit, custom event, and unity event. 
+  * Create and use prefabs
+  * User interface (touch, drag and drop) in the Android
+    * There are so many ways to implement it on Google. Unfortunately, I don't know which one is the best or the most proper way for my project yet. I just used a simple method that I can understand.
